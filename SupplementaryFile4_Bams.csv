@@ -1,0 +1,259 @@
+bam,SampleID,Species,Project,TechReps,Clones,lane,remove_lowquality,techrep_to_remove,clone_to_remove,Site,Actual_depth,lineage,region,file_size,alignment_rate,PolypDens
+ILL-BC29_S4_L002_R1_001_AGAC.nosymbio.fastq.bam,O4F,SSID,Hannah known lineages,NA,NA,1,NA,y,NA,NA,NA,1,Panama,811355,79.42,NA
+ILL-BC29_S4_L002_R1_001_CATC.nosymbio.fastq.bam,I2D,SSID,Hannah known lineages,NA,NA,1,NA,y,NA,NA,NA,3,Panama,153802,89.51,NA
+ILL-BC29_S4_L002_R1_001_CTAC.nosymbio.fastq.bam,I3I,SSID,Hannah known lineages,4,NA,1,NA,y,NA,NA,NA,1,Panama,1223131,88.24,NA
+ILL-BC29_S4_L002_R1_001_TGGT.nosymbio.fastq.bam,I3D,SSID,Hannah known lineages,NA,NA,1,NA,y,NA,NA,NA,2,Panama,900890,75.48,NA
+ILL-BC29_S4_L002_R1_001_TGTC.nosymbio.fastq.bam,I3C,SSID,Hannah known lineages,I3C,NA,1,NA,y,NA,NA,NA,2,Panama,714478,80.23,NA
+ILL-BC34_S6_L002_R1_001_CATC.nosymbio.fastq.bam,O2A,SSID,Hannah known lineages,O2A,NA,1,NA,y,NA,NA,NA,1,Panama,1449361,85.3,NA
+ILL-BC34_S6_L002_R1_001_CTAC.nosymbio.fastq.bam,I2E,SSID,Hannah known lineages,I2E,NA,1,NA,y,NA,NA,NA,2,Panama,707471,86.15,NA
+ILL-BC34_S6_L002_R1_001_TCAC.nosymbio.fastq.bam,I4F,SSID,Hannah known lineages,NA,14,1,NA,y,NA,NA,NA,2,Panama,589749,90.04,NA
+ILL-BC80_S5_L002_R1_001_AGAC.nosymbio.fastq.bam,I2I,SSID,Hannah known lineages,NA,NA,1,NA,y,NA,NA,NA,3,Panama,534185,90.02,NA
+ILL-BC80_S5_L002_R1_001_CTAC.nosymbio.fastq.bam,I3I,SSID,Hannah known lineages,4,NA,1,NA,y,NA,NA,NA,1,Panama,1244859,88.29,NA
+ILL-BC80_S5_L002_R1_001_TGGT.nosymbio.fastq.bam,I2H,SSID,Hannah known lineages,NA,NA,1,NA,y,NA,NA,NA,3,Panama,917332,82.47,NA
+ILL-BC80_S5_L002_R1_001_TGTC.nosymbio.fastq.bam,O2C,SSID,Hannah known lineages,NA,NA,1,NA,y,NA,NA,NA,1,Panama,1257696,76.15,NA
+1-MullenDavies_S1_ACCA.nosymbio.fastq.bam,I3C,SSID,Hannah known lineages,I3C,NA,3,NA,y,NA,Cristobal Island,NA,NA,Panama,151973,71.47,NA
+1-MullenDavies_S1_AGAC.nosymbio.fastq.bam,I2H,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,STRI point,NA,3,Panama,157818,79.13,NA
+1-MullenDavies_S1_AGTG.nosymbio.fastq.bam,I3I,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cristobal Island,NA,1,Panama,514464,87.66,NA
+1-MullenDavies_S1_CATC.nosymbio.fastq.bam,I4A,SSID,Hannah known lineages,I4A,NA,3,NA,y,NA,Punta Donato,NA,1,Panama,117761,89.86,NA
+1-MullenDavies_S1_CTAC.nosymbio.fastq.bam,O2H,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos South,NA,1,Panama,2109432,69.87,NA
+1-MullenDavies_S1_GACT.nosymbio.fastq.bam,O3D,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cayo de Agua,NA,1,Panama,365724,85.03,NA
+1-MullenDavies_S1_GCTT.nosymbio.fastq.bam,O2A,SSID,Hannah known lineages,O2A,NA,3,NA,y,NA,Bastimentos South,NA,1,Panama,176302,80.3,NA
+1-MullenDavies_S1_GTGA.nosymbio.fastq.bam,I4G,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Punta Donato,NA,NA,Panama,131815,29.25,NA
+1-MullenDavies_S1_TCAC.nosymbio.fastq.bam,O3B,SSID,Hannah known lineages,O3B,NA,3,NA,NA,NA,Cayo de Agua,NA,1,Panama,1030249,78.32,NA
+1-MullenDavies_S1_TCAG.nosymbio.fastq.bam,I4I,SSID,Hannah known lineages,NA,NA,3,NA,NA,y,Punta Donato,NA,2,Panama,242241,74.39,NA
+1-MullenDavies_S1_TGGT.nosymbio.fastq.bam,I2E,SSID,Hannah known lineages,I2E,NA,3,NA,NA,NA,STRI point,NA,2,Panama,190399,80.67,NA
+1-MullenDavies_S1_TGTC.nosymbio.fastq.bam,O2I,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos South,NA,1,Panama,1000850,85.8,NA
+2-MullenDavies_S2_ACCA.nosymbio.fastq.bam,O3H,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cayo de Agua,NA,1,Panama,262387,85.2,NA
+2-MullenDavies_S2_AGAC.nosymbio.fastq.bam,O3F,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cayo de Agua,NA,1,Panama,464305,82.45,NA
+2-MullenDavies_S2_AGTG.nosymbio.fastq.bam,O4A,SSID,Hannah known lineages,O4A,NA,3,NA,NA,NA,Bastimentos North,NA,1,Panama,458938,78.3,NA
+2-MullenDavies_S2_CATC.nosymbio.fastq.bam,O4C,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos North,NA,1,Panama,188019,86.17,NA
+2-MullenDavies_S2_CTAC.nosymbio.fastq.bam,I2B,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,STRI point,NA,2,Panama,312472,91.63,NA
+2-MullenDavies_S2_GACT.nosymbio.fastq.bam,I3F,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cristobal Island,NA,1,Panama,541779,64.01,NA
+2-MullenDavies_S2_GCTT.nosymbio.fastq.bam,I2A,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,STRI point,NA,2,Panama,456821,91.88,NA
+2-MullenDavies_S2_GTGA.nosymbio.fastq.bam,O4D,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos North,NA,1,Panama,307139,74.09,NA
+2-MullenDavies_S2_TCAC.nosymbio.fastq.bam,I3D,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cristobal Island,NA,2,Panama,635697,67.01,NA
+2-MullenDavies_S2_TCAG.nosymbio.fastq.bam,O4G,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos North,NA,1,Panama,557782,33.18,NA
+2-MullenDavies_S2_TGGT.nosymbio.fastq.bam,O3E,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cayo de Agua,NA,1,Panama,891487,82.63,NA
+2-MullenDavies_S2_TGTC.nosymbio.fastq.bam,I3A,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cristobal Island,NA,1,Panama,885051,89.96,NA
+3-MullenDavies_S3_ACCA.nosymbio.fastq.bam,I4H,SSID,Hannah known lineages,NA,NA,3,NA,NA,y,Punta Donato,NA,2,Panama,684704,74.5,NA
+3-MullenDavies_S3_AGAC.nosymbio.fastq.bam,I4F,SSID,Hannah known lineages,NA,NA,3,NA,NA,y,Punta Donato,NA,2,Panama,539345,90.89,NA
+3-MullenDavies_S3_AGTG.nosymbio.fastq.bam,O2B,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos South,NA,1,Panama,661928,58.54,NA
+3-MullenDavies_S3_CATC.nosymbio.fastq.bam,O2C,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos South,NA,1,Panama,416487,73.93,NA
+3-MullenDavies_S3_CTAC.nosymbio.fastq.bam,O3G,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cayo de Agua,NA,1,Panama,394186,65.77,NA
+3-MullenDavies_S3_GACT.nosymbio.fastq.bam,O4F,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos North,NA,1,Panama,200938,70.18,NA
+3-MullenDavies_S3_GCTT.nosymbio.fastq.bam,O3C,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cayo de Agua,NA,1,Panama,1038743,67.83,NA
+3-MullenDavies_S3_GTGA.nosymbio.fastq.bam,O2D,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos South,NA,1,Panama,1230926,75.46,NA
+3-MullenDavies_S3_TCAC.nosymbio.fastq.bam,O4E,SSID,Hannah known lineages,NA,o4e,3,NA,NA,NA,Bastimentos North,NA,1,Panama,528328,89.05,NA
+3-MullenDavies_S3_TCAG.nosymbio.fastq.bam,O2E,SSID,Hannah known lineages,NA,o2e,3,NA,y,NA,Bastimentos South,NA,1,Panama,867680,71.59,NA
+3-MullenDavies_S3_TGGT.nosymbio.fastq.bam,I3H,SSID,Hannah known lineages,NA,i3h,3,NA,y,NA,Cristobal Island,NA,1,Panama,911021,26.76,NA
+3-MullenDavies_S3_TGTC.nosymbio.fastq.bam,O3I,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cayo de Agua,NA,1,Panama,893496,65.28,NA
+4-MullenDavies_S4_ACCA.nosymbio.fastq.bam,I2I,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,STRI point,NA,3,Panama,299362,91.31,NA
+4-MullenDavies_S4_AGAC.nosymbio.fastq.bam,I4B,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Punta Donato,NA,2,Panama,251782,65.12,NA
+4-MullenDavies_S4_AGTG.nosymbio.fastq.bam,I4C,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Punta Donato,NA,2,Panama,275172,91.97,NA
+4-MullenDavies_S4_CATC.nosymbio.fastq.bam,I2D,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,STRI point,NA,3,Panama,184588,90.9,NA
+4-MullenDavies_S4_CTAC.nosymbio.fastq.bam,O2F,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos South,NA,1,Panama,205404,91.46,NA
+4-MullenDavies_S4_GACT.nosymbio.fastq.bam,I2E,SSID,Hannah known lineages,I2E,NA,3,NA,y,NA,STRI point,NA,2,Panama,312237,85.27,NA
+4-MullenDavies_S4_GCTT.nosymbio.fastq.bam,O4B,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos North,NA,1,Panama,195935,90.99,NA
+4-MullenDavies_S4_GTGA.nosymbio.fastq.bam,I2C,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,STRI point,NA,2,Panama,339598,91.75,NA
+4-MullenDavies_S4_TCAC.nosymbio.fastq.bam,O4E,SSID,Hannah known lineages,NA,o4e,3,NA,y,NA,Bastimentos North,NA,1,Panama,377056,90.99,NA
+4-MullenDavies_S4_TCAG.nosymbio.fastq.bam,O2E,SSID,Hannah known lineages,NA,o2e,3,NA,NA,NA,Bastimentos South,NA,1,Panama,675784,73.13,NA
+4-MullenDavies_S4_TGGT.nosymbio.fastq.bam,I3E,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cristobal Island,NA,2,Panama,453648,75.75,NA
+4-MullenDavies_S4_TGTC.nosymbio.fastq.bam,O2G,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos South,NA,2,Panama,245130,91.88,NA
+5-MullenDavies_S5_ACCA.nosymbio.fastq.bam,I2G,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,STRI point,NA,2,Panama,277361,91.32,NA
+5-MullenDavies_S5_AGAC.nosymbio.fastq.bam,I3G,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Cristobal Island,NA,2,Panama,554713,92.1,NA
+5-MullenDavies_S5_AGTG.nosymbio.fastq.bam,I2F,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,STRI point,NA,2,Panama,213697,87.18,NA
+5-MullenDavies_S5_CATC.nosymbio.fastq.bam,I4D,SSID,Hannah known lineages,NA,NA,3,NA,NA,y,Punta Donato,NA,2,Panama,290303,91.62,NA
+5-MullenDavies_S5_GACT.nosymbio.fastq.bam,O4H,SSID,Hannah known lineages,NA,NA,3,NA,NA,NA,Bastimentos North,NA,1,Panama,418962,89.9,NA
+5-MullenDavies_S5_GCTT.nosymbio.fastq.bam,I3C,SSID,Hannah known lineages,I3C,NA,3,NA,NA,NA,Cristobal Island,NA,2,Panama,499933,73.95,NA
+5-MullenDavies_S5_GTGA.nosymbio.fastq.bam,I4E,SSID,Hannah known lineages,NA,NA,3,NA,NA,y,Punta Donato,NA,2,Panama,466135,89.71,NA
+5-MullenDavies_S5_TCAC.nosymbio.fastq.bam,I4A,SSID,Hannah known lineages,I4A,NA,3,NA,NA,NA,Punta Donato,NA,1,Panama,510794,83.91,NA
+5-MullenDavies_S5_TGGT.nosymbio.fastq.bam,I2E,SSID,Hannah known lineages,I2E,NA,3,NA,y,NA,STRI point,NA,2,Panama,233878,78.18,NA
+6-MullenDavies_S6_TGGT.nosymbio.fastq.bam,I3H,SSID,Hannah known lineages,NA,i3h,3,NA,NA,NA,Cristobal Island,NA,1,Panama,2225067,24.99,NA
+8-MullenDavies_S8_AGAC.nosymbio.fastq.bam,O3B,SSID,Hannah known lineages,O3B,NA,3,NA,y,NA,Cayo de Agua,NA,1,Panama,756723,79.34,NA
+8-MullenDavies_S8_GTGA.nosymbio.fastq.bam,O4A,SSID,Hannah known lineages,O4A,NA,3,NA,y,NA,Bastimentos North,NA,1,Panama,487967,80.96,NA
+8-MullenDavies_S8_TGGT.nosymbio.fastq.bam,O2A,SSID,Hannah known lineages,O2A,NA,3,NA,NA,NA,Bastimentos South,NA,1,Panama,820929,81.9,NA
+G05_BC__S9_L002_R1_001_CTAC.nosymbio.fastq.bam,36,SSID,Panama 2022,3,NA,1,NA,NA,NA,STRI point,13,2,Panama,464641,91.83,7
+G05_BC__S9_L002_R1_001_GACT.nosymbio.fastq.bam,149,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,5,1,Panama,611221,90.74,22
+G05_BC__S9_L002_R1_001_GTGA.nosymbio.fastq.bam,71,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,646777,90.16,25
+G05_BC__S9_L002_R1_001_TCAC.nosymbio.fastq.bam,66,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,681380,88.73,30
+G06_BC__S10_L002_R1_001_AGAC.nosymbio.fastq.bam,165,SSID,Panama 2022,NA,5,1,NA,NA,y,Hospital Point,3,1,Panama,313124,90.63,23
+G06_BC__S10_L002_R1_001_GACT.nosymbio.fastq.bam,77,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,325176,89.52,22
+G06_BC__S10_L002_R1_001_GCTT.nosymbio.fastq.bam,137,SSID,Panama 2022,2,NA,1,NA,NA,NA,Hospital Point,7,1,Panama,5143782,87.91,19
+G06_BC__S10_L002_R1_001_TCAC.nosymbio.fastq.bam,54,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,23,2,Panama,1355135,91,8
+G07_BC__S11_L002_R1_001_AGTG.nosymbio.fastq.bam,154,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,5,1,Panama,1147939,89.85,32
+G07_BC__S11_L002_R1_001_CTAC.nosymbio.fastq.bam,102,SSID,Panama 2022,NA,6,1,NA,NA,NA,Cristobal Island,36,2,Panama,659578,91.55,11
+G07_BC__S11_L002_R1_001_GCTT.nosymbio.fastq.bam,137,SSID,Panama 2022,2,NA,1,NA,y,NA,Hospital Point,7,1,Panama,3181411,88.46,21
+G07_BC__S11_L002_R1_001_GTGA.nosymbio.fastq.bam,157,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,7,1,Panama,1426224,89.36,19
+G08_BC__S12_L002_R1_001_AGAC.nosymbio.fastq.bam,118,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,30,2,Panama,332847,91.23,11
+G08_BC__S12_L002_R1_001_CATC.nosymbio.fastq.bam,145,SSID,Panama 2022,NA,3,1,NA,NA,NA,Hospital Point,4,1,Panama,994349,89.91,23
+G08_BC__S12_L002_R1_001_GACT.nosymbio.fastq.bam,55,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,23,3,Panama,325733,90.33,17
+G08_BC__S12_L002_R1_001_GTGA.nosymbio.fastq.bam,152,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,6,1,Panama,596985,90.2,20
+G08_BC__S12_L002_R1_001_TCAC.nosymbio.fastq.bam,114,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,21,2,Panama,512515,91.35,9
+G08_BC__S12_L002_R1_001_TCAG.nosymbio.fastq.bam,158,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,6,1,Panama,483402,90.05,22
+G08_BC__S12_L002_R1_001_TGGT.nosymbio.fastq.bam,106,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,32,2,Panama,687031,91.56,10
+G08_BC__S12_L002_R1_001_TGTC.nosymbio.fastq.bam,101,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,33,3,Panama,969339,90.11,10
+G14_BC__S16_L002_R1_001_AGAC.nosymbio.fastq.bam,125,SSID,Panama 2022,NA,8,1,NA,NA,y,Hospital Point,30,3,Panama,235368,90.2,16
+G14_BC__S16_L002_R1_001_AGTG.nosymbio.fastq.bam,116,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,34,2,Panama,616163,87.04,5
+G14_BC__S16_L002_R1_001_CATC.nosymbio.fastq.bam,51,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,26,3,Panama,238412,90.79,11
+G14_BC__S16_L002_R1_001_GACT.nosymbio.fastq.bam,67,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,258027,91.26,23
+G14_BC__S16_L002_R1_001_GCTT.nosymbio.fastq.bam,163,SSID,Panama 2022,NA,5,1,NA,NA,NA,Hospital Point,2,1,Panama,407835,90.41,26
+G14_BC__S16_L002_R1_001_GTGA.nosymbio.fastq.bam,174,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,8,2,Panama,293944,91.67,16
+G14_BC__S16_L002_R1_001_TCAG.nosymbio.fastq.bam,110,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,27,2,Panama,728573,90.68,8
+G14_BC__S16_L002_R1_001_TGGT.nosymbio.fastq.bam,62,SSID,Panama 2022,NA,4,1,NA,NA,y,Cristobal Island,3,1,Panama,511054,90.53,27
+G14_BC__S16_L002_R1_001_TGTC.nosymbio.fastq.bam,105,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,36,3,Panama,994085,89.56,12
+G15_BC__S17_L002_R1_001_AGAC.nosymbio.fastq.bam,130,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,26,2,Panama,169459,91.81,14
+G15_BC__S17_L002_R1_001_CTAC.nosymbio.fastq.bam,132,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,24,2,Panama,321496,91.22,14
+G15_BC__S17_L002_R1_001_GACT.nosymbio.fastq.bam,93,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,27,2,Panama,219348,91.97,14
+G15_BC__S17_L002_R1_001_GCTT.nosymbio.fastq.bam,31,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,12,2,Panama,280856,92.04,14
+G15_BC__S17_L002_R1_001_TCAG.nosymbio.fastq.bam,56,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,18,3,Panama,296160,90.1,8
+G15_BC__S17_L002_R1_001_TGGT.nosymbio.fastq.bam,141,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,6,2,Panama,489880,91.76,11
+G16_BC__S18_L002_R1_001_ACCA.nosymbio.fastq.bam,188,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,8,2,Panama,267961,91.76,9
+G16_BC__S18_L002_R1_001_AGTG.nosymbio.fastq.bam,146,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,5,1,Panama,1260660,89.83,13
+G16_BC__S18_L002_R1_001_CTAC.nosymbio.fastq.bam,184,SSID,Panama 2022,NA,7,1,NA,NA,NA,Punta Donato,9,2,Panama,241776,92.34,9
+G16_BC__S18_L002_R1_001_GACT.nosymbio.fastq.bam,176,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,8,2,Panama,270280,91.56,6
+G16_BC__S18_L002_R1_001_TCAG.nosymbio.fastq.bam,41,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,11,2,Panama,638982,1.21,10
+G16_BC__S18_L002_R1_001_TGGT.nosymbio.fastq.bam,79,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,413514,90.66,31
+G16_BC__S18_L002_R1_001_TGTC.nosymbio.fastq.bam,151,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,6,1,Panama,854624,90.38,28
+ILL-BC24_S21_L002_R1_001_ACCA.nosymbio.fastq.bam,187,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,8,2,Panama,573620,91.13,8
+ILL-BC24_S21_L002_R1_001_AGTG.nosymbio.fastq.bam,193,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,10,2,Panama,987431,91.62,14
+ILL-BC24_S21_L002_R1_001_CTAC.nosymbio.fastq.bam,42,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,12,2,Panama,602344,90.92,11
+ILL-BC24_S21_L002_R1_001_GACT.nosymbio.fastq.bam,131,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,32,2,Panama,401037,89.89,14
+ILL-BC24_S21_L002_R1_001_GTGA.nosymbio.fastq.bam,104,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,35,3,Panama,914619,89.31,11
+ILL-BC24_S21_L002_R1_001_TCAG.nosymbio.fastq.bam,103,SSID,Panama 2022,NA,6,1,NA,NA,y,Cristobal Island,34,2,Panama,1869980,90.56,11
+ILL-BC24_S21_L002_R1_001_TGTC.nosymbio.fastq.bam,196,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,9,2,Panama,720827,91.41,8
+ILL-BC25_S2_L002_R1_001_AGTG.nosymbio.fastq.bam,68,SSID,Panama 2022,1,NA,1,NA,y,NA,Cristobal Island,3,1,Panama,1554838,89.66,32
+ILL-BC25_S2_L002_R1_001_CTAC.nosymbio.fastq.bam,75,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,357605,90.61,27
+ILL-BC25_S2_L002_R1_001_GCTT.nosymbio.fastq.bam,128,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,31,3,Panama,1339022,87.93,8
+ILL-BC26_S3_L002_R1_001_TCAG.nosymbio.fastq.bam,74,SSID,Panama 2022,NA,73,1,NA,NA,NA,Cristobal Island,3,1,Panama,607218,89.74,24
+ILL-BC26_S3_L002_R1_001_TGGT.nosymbio.fastq.bam,169,SSID,Panama 2022,NA,10,1,NA,NA,NA,Hospital Point,2,1,Panama,2001021,89.6,20
+ILL-BC27_S22_L002_R1_001_AGAC.nosymbio.fastq.bam,185,SSID,Panama 2022,NA,7,1,NA,NA,y,Punta Donato,9,2,Panama,322784,91.43,11
+ILL-BC27_S22_L002_R1_001_CATC.nosymbio.fastq.bam,109,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,31,2,Panama,731160,90.98,5
+ILL-BC27_S22_L002_R1_001_GACT.nosymbio.fastq.bam,97,SSID,Panama 2022,NA,1,1,NA,NA,NA,Cristobal Island,29,3,Panama,219340,89.57,11
+ILL-BC27_S22_L002_R1_001_GTGA.nosymbio.fastq.bam,124,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,29,2,Panama,573577,55.13,15
+ILL-BC27_S22_L002_R1_001_TGGT.nosymbio.fastq.bam,181,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,9,2,Panama,1075734,49.32,10
+ILL-BC29_S4_L002_R1_001_GACT.nosymbio.fastq.bam,50,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,25,3,Panama,717089,89.47,11
+ILL-BC29_S4_L002_R1_001_TCAC.nosymbio.fastq.bam,48,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,25,3,Panama,1094152,89.17,7
+ILL-BC30_S23_L002_R1_001_AGAC.nosymbio.fastq.bam,209,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,10,2,Panama,430378,90.26,14
+ILL-BC30_S23_L002_R1_001_CATC.nosymbio.fastq.bam,190,SSID,Panama 2022,NA,13,1,NA,NA,NA,Punta Donato,9,2,Panama,285952,91.37,13
+ILL-BC30_S23_L002_R1_001_CTAC.nosymbio.fastq.bam,199,SSID,Panama 2022,NA,14,1,NA,NA,NA,Punta Donato,9,2,Panama,268083,88.98,11
+ILL-BC30_S23_L002_R1_001_GTGA.nosymbio.fastq.bam,173,SSID,Panama 2022,NA,15,1,NA,NA,NA,Punta Donato,8,2,Panama,492012,91.16,8
+ILL-BC30_S23_L002_R1_001_TCAC.nosymbio.fastq.bam,213,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,9,2,Panama,425275,75.37,8
+ILL-BC30_S23_L002_R1_001_TGGT.nosymbio.fastq.bam,220,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,9,2,Panama,875134,90.9,10
+ILL-BC32_S20_L002_R1_001_AGAC.nosymbio.fastq.bam,201,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,9,2,Panama,857524,89.92,13
+ILL-BC32_S20_L002_R1_001_AGTG.nosymbio.fastq.bam,94,SSID,Panama 2022,NA,1,1,NA,NA,NA,Cristobal Island,27,3,Panama,520215,7.68,14
+ILL-BC32_S20_L002_R1_001_TGGT.nosymbio.fastq.bam,108,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,35,3,Panama,219182,91.15,20
+ILL-BC32_S20_L002_R1_001_TGTC.nosymbio.fastq.bam,225,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,11,2,Panama,1529791,90.19,12
+ILL-BC33_S1_L002_R1_001_ACCA.nosymbio.fastq.bam,126,SSID,Panama 2022,NA,8,1,NA,NA,NA,Hospital Point,28,3,Panama,480294,89.58,11
+ILL-BC33_S1_L002_R1_001_AGAC.nosymbio.fastq.bam,142,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,6,1,Panama,438591,90.49,19
+ILL-BC33_S1_L002_R1_001_AGTG.nosymbio.fastq.bam,68,SSID,Panama 2022,1,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,909094,90.1,34
+ILL-BC33_S1_L002_R1_001_CATC.nosymbio.fastq.bam,90,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,530524,5.9,13
+ILL-BC33_S1_L002_R1_001_CTAC.nosymbio.fastq.bam,89,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,2,Panama,233968,92.13,25
+ILL-BC33_S1_L002_R1_001_GTGA.nosymbio.fastq.bam,52,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,28,2,Panama,640683,91.65,11
+ILL-BC33_S1_L002_R1_001_TGTC.nosymbio.fastq.bam,120,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,32,2,Panama,1113852,88.14,6
+ILL-BC35_S19_L002_R1_001_CATC.nosymbio.fastq.bam,139,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,7,1,Panama,677722,90.16,28
+ILL-BC35_S19_L002_R1_001_CTAC.nosymbio.fastq.bam,203,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,9,2,Panama,406390,91.89,13
+ILL-BC35_S19_L002_R1_001_TGGT.nosymbio.fastq.bam,221,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,9,2,Panama,289828,91.42,9
+ILL-BC37_S14_L002_R1_001_ACCA.nosymbio.fastq.bam,45,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,10,2,Panama,464690,91.39,13
+ILL-BC37_S14_L002_R1_001_AGAC.nosymbio.fastq.bam,115,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,21,2,Panama,1490903,90.66,6
+ILL-BC37_S14_L002_R1_001_AGTG.nosymbio.fastq.bam,153,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,6,1,Panama,1263494,89.93,22
+ILL-BC37_S14_L002_R1_001_CATC.nosymbio.fastq.bam,64,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,436409,90.69,24
+ILL-BC37_S14_L002_R1_001_GACT.nosymbio.fastq.bam,65,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,455322,90.69,30
+ILL-BC37_S14_L002_R1_001_GCTT.nosymbio.fastq.bam,32,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,15,2,Panama,1112937,91.19,10
+ILL-BC37_S14_L002_R1_001_GTGA.nosymbio.fastq.bam,144,SSID,Panama 2022,NA,3,1,NA,NA,y,Hospital Point,4,1,Panama,749977,90.03,27
+ILL-BC37_S14_L002_R1_001_TCAC.nosymbio.fastq.bam,78,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,319332,90.43,28
+ILL-BC37_S14_L002_R1_001_TCAG.nosymbio.fastq.bam,156,SSID,Panama 2022,NA,2,1,NA,NA,y,Hospital Point,6,1,Panama,670507,89.92,30
+ILL-BC37_S14_L002_R1_001_TGTC.nosymbio.fastq.bam,47,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,25,2,Panama,1004460,91.17,8
+ILL-BC38_S15_L002_R1_001_ACCA.nosymbio.fastq.bam,39,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,8,2,Panama,487833,91.67,10
+ILL-BC38_S15_L002_R1_001_CTAC.nosymbio.fastq.bam,138,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,7,1,Panama,474413,90.64,21
+ILL-BC38_S15_L002_R1_001_GACT.nosymbio.fastq.bam,43,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,12,2,Panama,593379,92.04,9
+ILL-BC38_S15_L002_R1_001_GCTT.nosymbio.fastq.bam,44,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,11,2,Panama,635096,91.17,8
+ILL-BC38_S15_L002_R1_001_TCAC.nosymbio.fastq.bam,61,SSID,Panama 2022,NA,4,1,NA,NA,NA,Cristobal Island,3,1,Panama,885686,89.88,31
+ILL-BC38_S15_L002_R1_001_TCAG.nosymbio.fastq.bam,121,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,32,2,Panama,1403225,90.1,11
+ILL-BC38_S15_L002_R1_001_TGTC.nosymbio.fastq.bam,129,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,30,3,Panama,925865,89.23,7
+ILL-BC80_S5_L002_R1_001_GCTT.nosymbio.fastq.bam,37,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,11,2,Panama,1820067,90.35,9
+ILL-BC84_S24_L002_R1_001_AGTG.nosymbio.fastq.bam,98,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,31,3,Panama,891545,89.76,10
+ILL-BC84_S24_L002_R1_001_CATC.nosymbio.fastq.bam,194,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,9,2,Panama,448843,89.32,14
+ILL-BC84_S24_L002_R1_001_GCTT.nosymbio.fastq.bam,229,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,14,2,Panama,728767,91.37,12
+ILL-BC84_S24_L002_R1_001_GTGA.nosymbio.fastq.bam,215,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Punta Donato,8,2,Panama,162141,89.73,14
+ILL-BC90_S13_L002_R1_001_ACCA.nosymbio.fastq.bam,40,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,7,2,Panama,330227,91.63,14
+ILL-BC90_S13_L002_R1_001_AGAC.nosymbio.fastq.bam,33,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,10,2,Panama,606979,91.71,13
+ILL-BC90_S13_L002_R1_001_AGTG.nosymbio.fastq.bam,70,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,1255258,89.78,27
+ILL-BC90_S13_L002_R1_001_CATC.nosymbio.fastq.bam,159,SSID,Panama 2022,NA,2,1,NA,NA,NA,Hospital Point,6,1,Panama,585014,90.39,27
+ILL-BC90_S13_L002_R1_001_CTAC.nosymbio.fastq.bam,155,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,6,1,Panama,370710,90.91,37
+ILL-BC90_S13_L002_R1_001_GCTT.nosymbio.fastq.bam,34,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,9,2,Panama,995142,91.22,13
+ILL-BC90_S13_L002_R1_001_GTGA.nosymbio.fastq.bam,88,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,625935,90.02,26
+ILL-BC90_S13_L002_R1_001_TCAC.nosymbio.fastq.bam,46,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,26,2,Panama,437569,91.61,8
+ILL-BC90_S13_L002_R1_001_TCAG.nosymbio.fastq.bam,147,SSID,Panama 2022,NA,3,1,NA,NA,y,Hospital Point,5,1,Panama,693313,90.05,24
+ILL-BC90_S13_L002_R1_001_TGGT.nosymbio.fastq.bam,69,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Cristobal Island,3,1,Panama,812752,90.01,27
+ILL-BC90_S13_L002_R1_001_TGTC.nosymbio.fastq.bam,117,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,35,2,Panama,985374,87.86,8
+ILL-BC91_S7_L002_R1_001_CATC.nosymbio.fastq.bam,140,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,6,1,Panama,342934,90.47,24
+ILL-BC91_S7_L002_R1_001_CTAC.nosymbio.fastq.bam,36,SSID,Panama 2022,3,NA,1,NA,y,NA,STRI point,13,2,Panama,264400,92.16,9
+ILL-BC91_S7_L002_R1_001_GCTT.nosymbio.fastq.bam,122,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,30,3,Panama,714880,88.9,8
+ILL-BC91_S7_L002_R1_001_TGTC.nosymbio.fastq.bam,148,SSID,Panama 2022,NA,NA,1,NA,NA,NA,Hospital Point,5,1,Panama,604933,90.03,21
+ILL-BC94_S8_L002_R1_001_TCAC.nosymbio.fastq.bam,38,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,10,2,Panama,886763,90.89,8
+ILL-BC94_S8_L002_R1_001_TGGT.nosymbio.fastq.bam,35,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,12,2,Panama,696734,91.85,9
+ILL-BC94_S8_L002_R1_001_TGTC.nosymbio.fastq.bam,53,SSID,Panama 2022,NA,NA,1,NA,NA,NA,STRI point,25,3,Panama,695844,90.09,14
+20_S20_L001_R1_001_ACCA.nosymbio.fastq.bam,58,SSID,Panama 2022,NA,NA,2,NA,NA,NA,STRI point,19,3,Panama,804666,89.21,15
+20_S20_L001_R1_001_AGAC.nosymbio.fastq.bam,57,SSID,Panama 2022,NA,NA,2,NA,NA,NA,STRI point,18,3,Panama,1356567,89.05,12
+20_S20_L001_R1_001_AGTG.nosymbio.fastq.bam,59,SSID,Panama 2022,NA,NA,2,NA,NA,NA,STRI point,12,2,Panama,854878,89.81,8
+20_S20_L001_R1_001_CATC.nosymbio.fastq.bam,60,SSID,Panama 2022,NA,NA,2,NA,NA,NA,STRI point,15,2,Panama,718253,91.01,14
+20_S20_L001_R1_001_CTAC.nosymbio.fastq.bam,85,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,1818422,89.23,31
+20_S20_L001_R1_001_GACT.nosymbio.fastq.bam,96,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,28,2,Panama,311625,88.68,7
+20_S20_L001_R1_001_GCTT.nosymbio.fastq.bam,84,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,2,Panama,359513,88.68,10
+20_S20_L001_R1_001_GTGA.nosymbio.fastq.bam,63,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,1285639,89.38,19
+20_S20_L001_R1_001_TCAC.nosymbio.fastq.bam,87,SSID,Panama 2022,87,NA,2,NA,y,NA,Cristobal Island,3,1,Panama,1310806,89.37,29
+20_S20_L001_R1_001_TCAG.nosymbio.fastq.bam,76,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,819150,89.72,27
+20_S20_L001_R1_001_TGGT.nosymbio.fastq.bam,49,SSID,Panama 2022,49,NA,2,NA,y,NA,STRI point,25,2,Panama,616657,90.69,8
+20_S20_L001_R1_001_TGTC.nosymbio.fastq.bam,86,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,1110332,89.42,34
+21_S21_L001_R1_001_ACCA.nosymbio.fastq.bam,133,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,8,1,Panama,705096,88.98,23
+21_S21_L001_R1_001_AGAC.nosymbio.fastq.bam,100,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,31,2,Panama,384257,88.15,13
+21_S21_L001_R1_001_AGTG.nosymbio.fastq.bam,134,SSID,Panama 2022,134,11,2,NA,NA,y,Hospital Point,8,1,Panama,1648328,88.93,30
+21_S21_L001_R1_001_CATC.nosymbio.fastq.bam,135,SSID,Panama 2022,NA,11,2,NA,NA,NA,Hospital Point,7,1,Panama,397423,88.99,33
+21_S21_L001_R1_001_CTAC.nosymbio.fastq.bam,160,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,5,1,Panama,150085,85.93,20
+21_S21_L001_R1_001_GACT.nosymbio.fastq.bam,164,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,3,1,Panama,1876442,88.98,32
+21_S21_L001_R1_001_GCTT.nosymbio.fastq.bam,150,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,6,2,Panama,350629,87.07,9
+21_S21_L001_R1_001_GTGA.nosymbio.fastq.bam,136,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,7,1,Panama,77552,80.61,35
+21_S21_L001_R1_001_TCAC.nosymbio.fastq.bam,162,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,2,1,Panama,496323,88.59,20
+21_S21_L001_R1_001_TCAG.nosymbio.fastq.bam,143,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,4,1,Panama,104309,84.13,16
+21_S21_L001_R1_001_TGGT.nosymbio.fastq.bam,99,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,33,3,Panama,1018212,88.02,10
+21_S21_L001_R1_001_TGTC.nosymbio.fastq.bam,161,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,3,1,Panama,579130,89.1,32
+22_S22_L001_R1_001_ACCA.nosymbio.fastq.bam,170,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,3,1,Panama,1699344,88.83,32
+22_S22_L001_R1_001_AGAC.nosymbio.fastq.bam,168,SSID,Panama 2022,NA,10,2,NA,NA,y,Hospital Point,2,1,Panama,2508891,88.53,20
+22_S22_L001_R1_001_AGTG.nosymbio.fastq.bam,171,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,9,2,Panama,594809,89.19,13
+22_S22_L001_R1_001_CATC.nosymbio.fastq.bam,175,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,8,2,Panama,126735,83.68,12
+22_S22_L001_R1_001_CTAC.nosymbio.fastq.bam,189,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,9,2,Panama,170352,83.61,19
+22_S22_L001_R1_001_GACT.nosymbio.fastq.bam,214,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,8,2,Panama,857126,88.99,12
+22_S22_L001_R1_001_GCTT.nosymbio.fastq.bam,186,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,8,2,Panama,1383866,88.83,14
+22_S22_L001_R1_001_GTGA.nosymbio.fastq.bam,178,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,8,2,Panama,813189,89.33,10
+22_S22_L001_R1_001_TCAC.nosymbio.fastq.bam,134,SSID,Panama 2022,134,NA,2,NA,y,NA,Hospital Point,8,1,Panama,256639,84.3,37
+22_S22_L001_R1_001_TCAG.nosymbio.fastq.bam,183,SSID,Panama 2022,183,NA,2,NA,y,NA,Punta Donato,9,2,Panama,316032,88.35,10
+22_S22_L001_R1_001_TGGT.nosymbio.fastq.bam,166,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,2,1,Panama,481565,87.31,32
+22_S22_L001_R1_001_TGTC.nosymbio.fastq.bam,195,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,9,2,Panama,1121559,89.87,14
+23_S23_L001_R1_001_ACCA.nosymbio.fastq.bam,219,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,10,2,Panama,390999,88.27,15
+23_S23_L001_R1_001_AGAC.nosymbio.fastq.bam,218,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,10,2,Panama,1575816,89.95,14
+23_S23_L001_R1_001_AGTG.nosymbio.fastq.bam,224,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,10,2,Panama,632006,89.37,10
+23_S23_L001_R1_001_CATC.nosymbio.fastq.bam,87,SSID,Panama 2022,87,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,1150260,89.46,29
+23_S23_L001_R1_001_GCTT.nosymbio.fastq.bam,183,SSID,Panama 2022,183,NA,2,NA,NA,NA,Punta Donato,9,2,Panama,1028665,89.6,8
+23_S23_L001_R1_001_GTGA.nosymbio.fastq.bam,49,SSID,Panama 2022,49,NA,2,NA,NA,NA,STRI point,25,2,Panama,1316855,90.69,8
+23_S23_L001_R1_001_TGGT.nosymbio.fastq.bam,216,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Punta Donato,9,2,Panama,614492,89.78,8
+25_S25_L001_R1_001_ACCA.nosymbio.fastq.bam,81,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,775994,88.8,30
+25_S25_L001_R1_001_AGAC.nosymbio.fastq.bam,80,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,1754521,88.83,23
+25_S25_L001_R1_001_AGTG.nosymbio.fastq.bam,82,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,587819,89.2,38
+25_S25_L001_R1_001_CATC.nosymbio.fastq.bam,83,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,1025834,89.38,42
+25_S25_L001_R1_001_GTGA.nosymbio.fastq.bam,127,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,30,2,Panama,583127,89.15,16
+25_S25_L001_R1_001_TCAG.nosymbio.fastq.bam,167,SSID,Panama 2022,NA,NA,2,NA,NA,NA,Hospital Point,2,2,Panama,13410,27.8,27
+25_S25_L001_R1_001_TGGT.nosymbio.fastq.bam,73,SSID,Panama 2022,NA,74,2,NA,NA,y,Cristobal Island,3,1,Panama,773494,89.21,27
+24_S24_L001_R1_001_AGAC.nosymbio.fastq.bam,269,SSID,Panama 2023,NA,16,2,NA,NA,NA,Hospital Point,31,2,Panama,831775,89.07,NA
+24_S24_L001_R1_001_AGTG.nosymbio.fastq.bam,290,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Cristobal Island,35,2,Panama,1749458,90.2,NA
+25_S25_L001_R1_001_CTAC.nosymbio.fastq.bam,293,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Cristobal Island,36,2,Panama,2967471,90.3,NA
+25_S25_L001_R1_001_GACT.nosymbio.fastq.bam,hpb1,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Hospital Point,3,1,Panama,310324,86.08,NA
+25_S25_L001_R1_001_GCTT.nosymbio.fastq.bam,271,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Hospital Point,36,2,Panama,36772,39.68,NA
+25_S25_L001_R1_001_TCAC.nosymbio.fastq.bam,299,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Cristobal Island,25,2,Panama,107491,81.11,NA
+25_S25_L001_R1_001_TGTC.nosymbio.fastq.bam,298,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Cristobal Island,26,2,Panama,34257,58.99,NA
+26_S26_L001_R1_001_ACCA.nosymbio.fastq.bam,291,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Cristobal Island,37,3,Panama,520076,88.88,NA
+26_S26_L001_R1_001_AGAC.nosymbio.fastq.bam,272,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Cristobal Island,40,3,Panama,1439374,88.84,NA
+26_S26_L001_R1_001_AGTG.nosymbio.fastq.bam,292,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Cristobal Island,34,2,Panama,1034301,90.74,NA
+26_S26_L001_R1_001_CATC.nosymbio.fastq.bam,297,SSID,Panama 2023,NA,NA,2,NA,NA,NA,Cristobal Island,25,2,Panama,302750,90.76,NA
+26_S26_L001_R1_001_TGGT.nosymbio.fastq.bam,268,SSID,Panama 2023,NA,NA,2,NA,NA,y,Hospital Point,31,3,Panama,1056006,89.47,NA
+7_S7_L001_R1_001_GCTT.nosymbio.fastq.bam,300,SSID,Panama 2023,300,NA,2,NA,y,NA,Cristobal Island,29,2,Panama,1378221,89.09,NA
+23_S23_L001_R1_001_CTAC.nosymbio.fastq.bam,300,SSID,Panama 2024,300,NA,2,NA,NA,NA,Cristobal Island,29,2,Panama,1192630,90.4,NA
