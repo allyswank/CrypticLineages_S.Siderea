@@ -1,0 +1,511 @@
+# all of this must be run twice because there are two plates on two lanes
+
+# Run the wget command to pull files from Tufts
+
+wget -r -nH --cut-dirs=1 -nc ftp://sarah.davies:XVddLhQ@130.64.74.72//240614_0047_Sarah_Davies-8175-remade #Plate1
+wget -r -nH --cut-dirs=1 -nc ftp://sarah.davies:XVddLhQ@130.64.74.72//240617_0048_Sarah_Davies-8175 #Plate2
+
+#Run md5sum to check that all of the files transferred properly
+md5sum *.fastq* > Panama_md5sum.md5
+diff Panama_md5sum.md5 md5sum.txt
+	# no output = match
+
+
+#####################################################################################################################
+################################################# Plate 1  ##########################################################
+#####################################################################################################################
+
+
+
+# check the number of files (726 total per plate; means 363 PE files with the 363rd being the unknown)
+ls | grep .fastq. | wc -l
+
+# Copy the fastq files to working folder
+cp /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/fastq_Lane1/*.gz /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/samples
+
+# copy bbmap folder from Colleen's directory
+
+
+## Adaptors for the barcodes (Hyb_F*_i5/Hyb_R*_i7) used in this run
+# Forward adaptor:  AATGATACGGCGACCAC
+# Reverse adaptor:  CAAGCAGAAGACGGCATAC
+
+# These along with the reverse complements of the adaptors are saved as a fasta file:
+nano adaptors.fasta
+
+# ---
+>forward
+AATGATACGGCGACCAC
+>forwardrc
+GTGGTCGCCGTATCATT
+>reverse
+CAAGCAGAAGACGGCATAC
+>reverserc
+GTATGCCGTCTTCTGCTTG
+# ---
+
+### Cleaning and the separating samples ----*
+## Note: Illumina should have cut these out already, normal if you don't get any
+
+## Renaming the files
+# make a list of sample names (will save A1_S1_L001_R2_001.fastq.gz to A1 -- due to -f 1)
+ls *R1_001.fastq.gz | cut -d '_' -f 1 > samples.list
+
+# remove unneeded text from file names (do this for .gz files)
+nano rename.sh
+# ---
+#! /bin/bash -l
+
+gunzip *.gz
+
+for file in $(cat samples.list); do  
+mv ${file}_*R1*.fastq ${file}_R1.fastq; 
+mv ${file}_*R2*.fastq ${file}_R2.fastq; 
+done
+# ---
+
+## Remove reads that still have the adaptor sequence (they should not be there)
+nano adapt_rm.sh
+# ---
+#! /bin/bash -l
+
+for file in $(cat samples.list); do 
+/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1.fastq in2=${file}_R2.fastq ref=adaptors.fasta out1=${file}_R1_NoIll.fastq out2=${file}_R2_NoIll.fastq; 
+done &>bbduk_NoIll.log
+# ---
+
+
+# You can check how many were removed like this: (I had none so nothing was removed)
+grep "Total Removed:" bbduk_NoIll.log 
+# example of what output should look like (x each sample)
+# Total Removed:          	0 reads (0.00%) 	0 bases (0.00%)
+
+
+# moving these into 'adapt_rm_files' directory
+mv *NoIll.fastq adapt_rm_files/
+
+
+## Remove first 4 bases (degenerate primers created them)
+nano rm_4base.sh
+# ---
+#! /bin/bash -l
+
+for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/samples/samples.list); do 
+/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1_NoIll.fastq in2=${file}_R2_NoIll.fastq ftl=4 out1=${file}_R1_NoIll_No4N.fastq out2=${file}_R2_NoIll_No4N.fastq; 
+done &>bbduk_No4N.log
+# ---
+
+# moving these into 'degen_rm' directory
+mv *No4N.fastq ./degen_rm
+
+
+
+#####################################################################################################################
+################################################# ITS2 samples ######################################################
+#####################################################################################################################
+
+## NOTE: If submitting to SymPortal, we want to keep the primers at request (but I am leaving that code here for reference)
+
+## ITS2 primers (SYM_VAR_REV/SYM_VAR_5.8S2) used in this run
+
+# Forward ITS2 primer:  GAATTGCAGAACTCCGTGAACC
+# Reverse ITS2 primer:  CGGGTTCWCTTGTYTGACTTCATGC
+
+# saving these as a file to input
+nano ITS2_primers.fasta
+
+# ---
+>forward
+GAATTGCAGAACTCCGTGAACC
+>reverse
+CGGGTTCWCTTGTYTGACTTCATGC
+# ---
+
+## only keeping reads that start with the ITS2 primer
+# higher k = more reads removed, but cannot surpass k=20 or 21
+nano its_pull.sh
+# ---
+#! /bin/bash -l
+
+for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/samples/samples.list); do 
+/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1_NoIll_No4N.fastq in2=${file}_R2_NoIll_No4N.fastq k=15 restrictleft=21 ref=ITS2_primers.fasta outm1=${file}_R1_NoIll_No4N_ITS.fastq outu1=${file}_R1_check.fastq outm2=${file}_R2_NoIll_No4N_ITS.fastq outu2=${file}_R2_check.fastq; 
+done &>bbduk_ITS.log
+
+#for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/samples/samples.list); do 
+#/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1_NoIll_No4N.fastq in2=${file}_R2_NoIll_No4N.fastq k=15 restrictleft=21 literal=GAATTGCAGAACTCCGTGAACC,CGGGTTCWCTTGTYTGACTTCATGC outm1=${file}_R1_NoIll_No4N_ITS.fastq outu1=${file}_R1_check.fastq outm2=${file}_R2_NoIll_No4N_ITS.fastq outu2=${file}_R2_check.fastq; 
+#done &>bbduk_ITS.log
+# ---
+
+
+## Now you can check the log file (bbduk_ITS.log) to see # counts pulled with the primers ('Contaminants') -- these are saved as {file}_R1_NoIll_No4N_ITS.fastq
+head -25 bbduk_ITS.log
+
+# Plate 1
+
+# Input:                          73660 reads             18194020 bases.
+# Contaminants:                   8688 reads (11.79%)     2145936 bases (11.79%)
+# Total Removed:                  8688 reads (11.79%)     2145936 bases (11.79%) #These are counts of ITS2
+# Result:                         64972 reads (88.21%)    16048084 bases (88.21%)
+
+****
+
+# Plate 2
+
+#Input:                          71132 reads             17569604 bases.
+#Contaminants:                   7898 reads (11.10%)     1950806 bases (11.10%)
+#Total Removed:                  7898 reads (11.10%)     1950806 bases (11.10%) #These are counts of ITS2
+#Result:                         63234 reads (88.90%)    15618798 bases (88.90%)
+
+
+
+# moving these into 'ITS2_out_files' directory
+mv *ITS.fastq ./ITS2_out_files/
+mv *check.fastq ./ITS2_out_files/
+
+
+## To get the total counts per raw file:
+grep -c '@' *.fastq >> raw_counts.txt
+
+
+## ----- Stopping here with the ITS2 files since SymPortal requests primers remain in the reads
+# send samples on symportal - email symportal@gmail.com to have account created
+
+
+
+
+#####################################################################################################################
+################################################## 16S samples ######################################################
+#####################################################################################################################
+
+# go to directory with all samples with the first four bases and adaptors removed
+cd /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/samples/adapt_rm_files/degen_rm
+
+## 16S primers (16s_806r/16s_515f) used in this run
+
+# Forward 16S primer:  GTGYCAGCMGCCGCGGTAA
+# Reverse 16S primer:  GGACTACNVGGGTWTCTAAT
+
+# saving these as a file to input (the 16s_primers.fasta are the bad primers we double checked)
+nano 16S_primers.fasta
+
+# ---
+>forward
+GTGYCAGCMGCCGCGGTAA
+>reverse
+GGACTACNVGGGTWTCTAAT
+# ---
+
+## only keeping reads that start with the 16S primer
+# higher k = more reads removed, but cannot surpass k=20 or 21
+nano pull_16s.sh
+# ---
+#! /bin/bash -l
+
+for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/samples/samples.list); do 
+/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1_NoIll_No4N.fastq in2=${file}_R2_NoIll_No4N.fastq k=7 restrictleft=20 ref=16S_primers.fasta outm1=${file}_R1_NoIll_No4N_16S.fastq outu1=${file}_R1_16Scheck.fastq outm2=${file}_R2_NoIll_No4N_16S.fastq outu2=${file}_R2_16Scheck.fastq; 
+done &>bbduk_16S.log
+# ---
+
+#Check number of reads ("contaminants") removed
+head -25 bbduk_16S.log
+
+Input:                          73660 reads             18194020 bases.
+Contaminants:                   64882 reads (88.08%)    16025854 bases (88.08%)
+Total Removed:                  64882 reads (88.08%)    16025854 bases (88.08%) #This is the 16S Counts
+Result:                         8778 reads (11.92%)     2168166 bases (11.92%)
+
+
+# moving these into '16S_out_files' directory
+mkdir 16S_out_files
+mv *16S.fastq ./16S_out_files/
+mv *16Scheck.fastq ./16S_out_files/
+
+
+## Use cutadapt to remove primer:
+nano cutprime.sh
+# ---
+#! /bin/bash -l
+
+module load cutadapt
+
+for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/samples/samples.list)
+do
+cutadapt -g GTGYCAGCMGCCGCGGTAA -a ATTAGAWACCCVNGTAGTCC -G GGACTACNVGGGTWTCTAAT -A TTACCGCGGCMGCTGYCAC -n 2 --discard-untrimmed -o ${file}_16S_R1.fastq -p ${file}_16S_R2.fastq ${file}_R1_NoIll_No4N_16S.fastq ${file}_R2_NoIll_No4N_16S.fastq
+done &> clip.log
+# ---
+
+# this will save the files as the original name (i.e., A1_16S_R1.fastq)
+
+
+## Move the final files to the 'final_16S' directory
+mkdir final_16S
+mv *R1.fastq ./final_16S/
+mv *R2.fastq ./final_16S/
+
+
+
+
+#####################################################################################################################
+################################################# Plate 2  ##########################################################
+#####################################################################################################################
+
+
+
+# check the number of files (726 total per plate; means 363 PE files with the 363rd being the unknown)
+ls | grep .fastq. | wc -l
+
+# Copy the fastq files to working folder
+cp /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate2/fastq_Lane1/*.gz /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate2/samples
+
+## Adaptors for the barcodes (Hyb_F*_i5/Hyb_R*_i7) used in this run
+# Forward adaptor:  AATGATACGGCGACCAC
+# Reverse adaptor:  CAAGCAGAAGACGGCATAC
+
+# These along with the reverse complements of the adaptors are saved as a fasta file:
+nano adaptors.fasta
+
+# ---
+>forward
+AATGATACGGCGACCAC
+>forwardrc
+GTGGTCGCCGTATCATT
+>reverse
+CAAGCAGAAGACGGCATAC
+>reverserc
+GTATGCCGTCTTCTGCTTG
+# ---
+
+### Cleaning and the separating samples ----*
+## Note: Illumina should have cut these out already, normal if you don't get any
+
+## Renaming the files
+# make a list of sample names (will save A1_S1_L001_R2_001.fastq.gz to A1 -- due to -f 1)
+ls *R1_001.fastq.gz | cut -d '_' -f 1 > samples.list
+
+# remove unneeded text from file names (do this for .gz files)
+nano rename.sh
+# ---
+#! /bin/bash -l
+
+gunzip *.gz
+
+for file in $(cat samples.list); do  
+mv ${file}_*R1*.fastq ${file}_R1.fastq; 
+mv ${file}_*R2*.fastq ${file}_R2.fastq; 
+done
+# ---
+
+## Remove reads that still have the adaptor sequence (they should not be there)
+nano adapt_rm.sh
+# ---
+#! /bin/bash -l
+
+for file in $(cat samples.list); do 
+/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1.fastq in2=${file}_R2.fastq ref=adaptors.fasta out1=${file}_R1_NoIll.fastq out2=${file}_R2_NoIll.fastq; 
+done &>bbduk_NoIll.log
+# ---
+
+
+# You can check how many were removed like this: (I had none so nothing was removed)
+grep "Total Removed:" bbduk_NoIll.log 
+# example of what output should look like (x each sample)
+# Total Removed:          	0 reads (0.00%) 	0 bases (0.00%)
+
+
+# moving these into 'adapt_rm_files' directory
+mv *NoIll.fastq adapt_rm_files/
+
+
+## Remove first 4 bases (degenerate primers created them)
+nano rm_4base.sh
+# ---
+#! /bin/bash -l
+
+for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate2/samples/samples.list); do 
+/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1_NoIll.fastq in2=${file}_R2_NoIll.fastq ftl=4 out1=${file}_R1_NoIll_No4N.fastq out2=${file}_R2_NoIll_No4N.fastq; 
+done &>bbduk_No4N.log
+# ---
+
+# moving these into 'degen_rm' directory
+mv *No4N.fastq ./degen_rm
+
+
+
+#####################################################################################################################
+################################################# ITS2 samples ######################################################
+#####################################################################################################################
+
+## NOTE: If submitting to SymPortal, we want to keep the primers at request
+
+## ITS2 primers (SYM_VAR_REV/SYM_VAR_5.8S2) used in this run
+
+# Forward ITS2 primer:  GAATTGCAGAACTCCGTGAACC
+# Reverse ITS2 primer:  CGGGTTCWCTTGTYTGACTTCATGC
+
+# saving these as a file to input
+nano ITS2_primers.fasta
+
+# ---
+>forward
+GAATTGCAGAACTCCGTGAACC
+>reverse
+CGGGTTCWCTTGTYTGACTTCATGC
+# ---
+
+## only keeping reads that start with the ITS2 primer
+# higher k = more reads removed, but cannot surpass k=20 or 21
+nano its_pull.sh
+# ---
+#! /bin/bash -l
+
+for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate2/samples/samples.list); do 
+/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1_NoIll_No4N.fastq in2=${file}_R2_NoIll_No4N.fastq k=15 restrictleft=21 ref=ITS2_primers.fasta outm1=${file}_R1_NoIll_No4N_ITS.fastq outu1=${file}_R1_check.fastq outm2=${file}_R2_NoIll_No4N_ITS.fastq outu2=${file}_R2_check.fastq; 
+done &>bbduk_ITS.log
+
+#for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate2/samples/samples.list); do 
+#/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1_NoIll_No4N.fastq in2=${file}_R2_NoIll_No4N.fastq k=15 restrictleft=21 literal=GAATTGCAGAACTCCGTGAACC,CGGGTTCWCTTGTYTGACTTCATGC outm1=${file}_R1_NoIll_No4N_ITS.fastq outu1=${file}_R1_check.fastq outm2=${file}_R2_NoIll_No4N_ITS.fastq outu2=${file}_R2_check.fastq; 
+#done &>bbduk_ITS.log
+# ---
+
+
+## Now you can check the log file (bbduk_ITS.log) to see # counts pulled with the primers ('Contaminants') -- these are saved as {file}_R1_NoIll_No4N_ITS.fastq
+head -25 bbduk_ITS.log
+
+# Plate 1
+
+# Input:                          73660 reads             18194020 bases.
+# Contaminants:                   8688 reads (11.79%)     2145936 bases (11.79%)
+# Total Removed:                  8688 reads (11.79%)     2145936 bases (11.79%) #These are counts of ITS2
+# Result:                         64972 reads (88.21%)    16048084 bases (88.21%)
+
+****
+
+# Plate 2
+
+#Input:                          71132 reads             17569604 bases.
+#Contaminants:                   7898 reads (11.10%)     1950806 bases (11.10%)
+#Total Removed:                  7898 reads (11.10%)     1950806 bases (11.10%) #These are counts of ITS2
+#Result:                         63234 reads (88.90%)    15618798 bases (88.90%)
+
+
+
+# moving these into 'ITS2_out_files' directory
+mv *ITS.fastq ./ITS2_out_files/
+mv *check.fastq ./ITS2_out_files/
+
+
+## To get the total counts per raw file:
+grep -c '@' *.fastq >> raw_counts.txt
+
+
+## ----- Stopping here with the ITS2 files since SymPortal requests primers remain in the reads
+# send samples on symportal - email symportal@gmail.com to have account created
+
+
+
+
+#####################################################################################################################
+################################################## 16S samples ######################################################
+#####################################################################################################################
+
+# go to directory with all samples with the first four bases and adaptors removed
+cd /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate2/samples/adapt_rm_files/degen_rm
+
+## 16S primers (16s_806r/16s_515f) used in this run
+
+# Forward 16S primer:  GTGYCAGCMGCCGCGGTAA
+# Reverse 16S primer:  GGACTACNVGGGTWTCTAAT
+
+# saving these as a file to input (the 16s_primers.fasta are the bad primers we double checked)
+nano 16S_primers.fasta
+
+# ---
+>forward
+GTGYCAGCMGCCGCGGTAA
+>reverse
+GGACTACNVGGGTWTCTAAT
+# ---
+
+## only keeping reads that start with the 16S primer
+# higher k = more reads removed, but cannot surpass k=20 or 21
+nano pull_16s.sh
+# ---
+#! /bin/bash -l
+
+for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate2/samples/samples.list); do 
+/projectnb/davieslab/allys/Panama2022/holobiont-data/Plate1/bbmap/bbduk.sh in1=${file}_R1_NoIll_No4N.fastq in2=${file}_R2_NoIll_No4N.fastq k=7 restrictleft=20 ref=16S_primers.fasta outm1=${file}_R1_NoIll_No4N_16S.fastq outu1=${file}_R1_16Scheck.fastq outm2=${file}_R2_NoIll_No4N_16S.fastq outu2=${file}_R2_16Scheck.fastq; 
+done &>bbduk_16S.log
+# ---
+
+#Check number of reads ("contaminants") removed
+head -25 bbduk_16S.log
+
+Input:                          71132 reads             17569604 bases.
+Contaminants:                   63054 reads (88.64%)    15574338 bases (88.64%)
+Total Removed:                  63054 reads (88.64%)    15574338 bases (88.64%) #This is the counts of 16S reads
+Result:                         8078 reads (11.36%)     1995266 bases (11.36%)
+
+
+# moving these into '16S_out_files' directory
+mkdir 16S_out_files
+mv *16S.fastq ./16S_out_files/
+mv *16Scheck.fastq ./16S_out_files/
+
+
+## Use cutadapt to remove primer:
+nano cutprime.sh
+# ---
+#! /bin/bash -l
+
+module load cutadapt
+
+for file in $(cat /projectnb/davieslab/allys/Panama2022/holobiont-data/Plate2/samples/samples.list)
+do
+cutadapt -g GTGYCAGCMGCCGCGGTAA -a ATTAGAWACCCVNGTAGTCC -G GGACTACNVGGGTWTCTAAT -A TTACCGCGGCMGCTGYCAC -n 2 --discard-untrimmed -o ${file}_16S_R1.fastq -p ${file}_16S_R2.fastq ${file}_R1_NoIll_No4N_16S.fastq ${file}_R2_NoIll_No4N_16S.fastq
+done &> clip.log
+# ---
+
+# this will save the files as the original name (i.e., A1_16S_R1.fastq)
+
+
+## Move the final files to the 'final_16S' directory
+mkdir final_16S
+mv *R1.fastq ./final_16S/
+mv *R2.fastq ./final_16S/
+
+
+###################### Rename samples from well names to sampleID using Renaming_16S_Plates-to-samplename.R #############################
+# move samples to shared directory
+# /projectnb/davieslab/allys/Panama2022/holobiont-data/all_16s
+
+######################################################## move into 16S_Part1.Rmd ########################################################
+
+
+
+
+#------------------ Notes on what the bbduk.sh and cutadapt commands mean 
+
+### Notes on bbduk.sh use:
+# in1=            Main input file
+# in2=            Input for 2nd read of pairs in a different file 
+# ref=	          Comma-delimited list of reference files.
+# out1=	          Write reads here that do not contain kmers matching the database.
+# out2=	          Use this to write 2nd read of pairs to a different file.
+# k=              Kmer (nucleotide sequence of a certain length) length used for finding contaminants. Contaminants shorter than k will not be found.  k must be at least 1.
+# restrictleft=   If positive, only look for kmer matches in the leftmost X bases.
+# literal=        Comma-delimited list of literal reference sequences.
+# ftl=            Trim the leftmost n bases  
+# outm1=          Write reads here that fail filters. In default kfilter mode, this means any read with a matching kmer. In any mode, it also includes reads that fail filters such as minlength, mingc, maxgc, entropy, etc.  In other words, it includes all reads that do not go to 'out'. (These are the ones with the primers to proceed with)
+# outu1=          Reads that pass all filtering criteria.
+# outm2=          (same as outm1 for the second file)
+# outu2=          (same as outu1 for the second file)
+
+
+### Notes on cutadapt use:
+# -g Sequence of an adapter ligated to the 5' end (forward primer)
+# -a Sequence of an adapter ligated to the 3' end (RC of the reverse primer)
+# -G 5' adapter to be removed from R2 (reverse primer)
+# -A 3' adapter to be removed from R2 (RC of the forward primer)
+# -o Write trimmed reads to FILE.
+# -p paired-output FILE
+# -max-n 0 Discard reads with more than COUNT 'N' bases (means 0 Ns allowed)
